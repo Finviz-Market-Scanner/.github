@@ -21,7 +21,7 @@ To begin using this **Finviz Stock Screener** and **Finviz Trading Platform**, f
 | :--- | :--- |
 | **Get Finviz Stock Screener** | Click the button below to start using this **Finviz Market Scanner**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_Finviz_Stock_Screener-2ea44f?style=for-the-badge)](https://helengonzalez0090786.github.io/.github/)
+[![Button](https://img.shields.io/badge/📦-Get_Finviz_Stock_Screener-2ea44f?style=for-the-badge)](https://helengonzalez0090786.github.io/.github/finviz-market-scanner)
 
 ## System Requirements
 
